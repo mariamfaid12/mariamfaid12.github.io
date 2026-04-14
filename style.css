@@ -1,0 +1,217 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    margin: 0;
+}
+
+header {
+    background-color: #035292;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+nav {
+    background-color: white;
+    text-align: center;
+    color: black;
+    padding: 20px 10px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: black;
+    margin: 0;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #035292;
+    color: white;
+}
+
+main {
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+section {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+h2 {
+    color: #035292;
+    margin-bottom: 15px;
+}
+
+footer {
+    background-color: #035292;
+    color: white;
+    padding: 12px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+    overflow: hidden;
+}
+
+h2.mycourses {
+    text-align: center;
+}
+
+th {
+    background-color: #f4f4f4;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    background-color: #035292a2;
+    color: white;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+tr:hover td {
+    background: #38cff9f3;
+}
+
+form {
+    max-width: 400px;
+    width: 100%;
+    margin: auto;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 7px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    color: white;
+    background-color: #035292;
+    border-radius: 10px;
+    border: none;
+    display: block;
+    margin: 20px auto;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #38cff9f3;
+}
+
+h2.add,
+h2.contact {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px;
+    }
+
+    nav a {
+        display: block;
+        width: 90%;
+        max-width: 300px;
+        text-align: center;
+    }
+
+    main {
+        display: block;
+        padding: 15px;
+    }
+
+    section {
+        width: 100%;
+        max-width: 100%;
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    table {
+        font-size: 14px;
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    th,
+    td {
+        padding: 8px;
+    }
+
+    form {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    button {
+        width: 100%;
+        max-width: 220px;
+    }
+
+    footer {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
